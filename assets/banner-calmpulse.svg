@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+<title id="title">CalmPulse — Biofeedback acessível para saúde mental</title>
+<desc id="desc">Banner tecnológico em roxo escuro, com linha de batimento cardíaco, circuito eletrônico tridimensional ilustrativo e o nome CalmPulse.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A102A"/><stop offset=".52" stop-color="#1D1951"/><stop offset="1" stop-color="#403180"/></linearGradient>
+  <radialGradient id="aura"><stop offset="0" stop-color="#A58BFF" stop-opacity=".44"/><stop offset="1" stop-color="#A58BFF" stop-opacity="0"/></radialGradient>
+  <linearGradient id="pulse" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#6DE4F5"/><stop offset=".5" stop-color="#AB98FF"/><stop offset="1" stop-color="#55EBCB"/></linearGradient>
+  <linearGradient id="board" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#147EBA"/><stop offset=".5" stop-color="#166190"/><stop offset="1" stop-color="#17265F"/></linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E9E6FF"/><stop offset="1" stop-color="#9FB0F9"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#A59FF3" stroke-opacity=".10" fill="none" stroke-width="1"/></pattern>
+  <filter id="glow" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="5"/></filter>
+  <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#020618" flood-opacity=".7"/></filter>
+</defs>
+<rect width="1200" height="380" rx="25" fill="url(#bg)"/>
+<rect width="1200" height="380" rx="25" fill="url(#grid)"/>
+<circle cx="917" cy="178" r="300" fill="url(#aura)"/>
+<circle cx="1050" cy="30" r="190" fill="url(#aura)" opacity=".35"/>
+<path d="M35 285H170L183 271L201 303L226 223L249 322L269 273H331L354 251L380 288H452" fill="none" stroke="url(#pulse)" stroke-width="13" stroke-linejoin="round" opacity=".24" filter="url(#glow)"/>
+<path d="M35 285H170L183 271L201 303L226 223L249 322L269 273H331L354 251L380 288H452" fill="none" stroke="url(#pulse)" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+  <rect x="68" y="49" width="186" height="31" rx="15.5" fill="#352B78" stroke="#776AE1" stroke-opacity=".55"/>
+  <circle cx="84" cy="64.5" r="5" fill="#5EECC9"/>
+  <text x="96" y="69.8" fill="#D6D4FF" font-weight="650" font-size="13" letter-spacing="1.4">HEALTHTECH • FMU</text>
+  <text x="66" y="168" fill="#FFFFFF" font-size="85" font-weight="800" letter-spacing="-4.5">CalmPulse</text>
+  <text x="70" y="209" fill="#C9C9FC" font-size="23" font-weight="460">Biofeedback acessível para saúde mental</text>
+  <text x="70" y="337" fill="#B4AFF2" font-size="15" font-weight="700" letter-spacing="2.2">DO CÓDIGO À CALMA  ·  ODS 3</text>
+</g>
+<path d="M678 310C716 310 735 281 760 281S820 315 846 283" fill="none" stroke="#60E6D5" stroke-width="2" opacity=".55" stroke-dasharray="8 9"/>
+<g transform="translate(947 185) rotate(-13)" filter="url(#shadow)">
+  <rect x="-165" y="-102" width="312" height="213" rx="23" fill="#071B3C" stroke="#5C73CC" stroke-width="4"/>
+  <rect x="-155" y="-94" width="292" height="196" rx="17" fill="url(#board)" stroke="#3AADE9" stroke-opacity=".8" stroke-width="1.5"/>
+  <path d="M-145 67H124M-145 -67H124M-130 0H108" stroke="#7AC7F3" stroke-opacity=".2" stroke-width="3"/>
+  <path d="M-123 72V-59M-89 72V-59M91 72V-59" stroke="#7AC7F3" stroke-opacity=".19" stroke-width="2"/>
+  <rect x="-160" y="-85" width="22" height="150" rx="4" fill="#0B1027"/>
+  <rect x="120" y="-79" width="21" height="155" rx="4" fill="#0B1027"/>
+  <g fill="#B3BDCF">
+    <rect x="-176" y="-47" width="21" height="40" rx="4"/><rect x="-176" y="15" width="21" height="37" rx="4"/>
+    <rect x="-90" y="-110" width="57" height="15" rx="3"/><rect x="31" y="-110" width="65" height="15" rx="3"/>
+    <rect x="-110" y="100" width="68" height="18" rx="3"/><rect x="11" y="100" width="67" height="18" rx="3"/>
+  </g>
+  <rect x="-59" y="-45" width="114" height="78" rx="11" fill="#0A1930" stroke="#9BC0F0" stroke-width="2"/>
+  <rect x="-39" y="-28" width="74" height="40" rx="7" fill="#162D59" stroke="#485FB9"/>
+  <path d="M-28 -5H-17L-7 -18L3 7L13 -4H29" fill="none" stroke="#70F5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#D5E6F5"><circle cx="-119" cy="-58" r="5"/><circle cx="107" cy="75" r="5"/><circle cx="-118" cy="80" r="5"/><circle cx="100" cy="-55" r="5"/></g>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif"><text x="-54" y="51" font-size="13" fill="#C3DEFA" font-weight="750">ARDUINO UNO</text><text x="-47" y="-63" font-size="11" fill="#D5F6FF" letter-spacing="2">CALMPULSE</text></g>
+</g>
+<g fill="none" stroke-linecap="round"><path d="M1100 90C1123 70 1144 72 1161 52" stroke="#6CF2D9" stroke-width="4"/><path d="M1118 111C1147 108 1156 129 1181 124" stroke="#A997FF" stroke-width="4"/><path d="M1061 290C1095 309 1135 292 1168 318" stroke="#6AD3F8" stroke-width="4"/></g>
+<g fill="#E5FFFF"><circle cx="1161" cy="52" r="5"/><circle cx="1181" cy="124" r="5"/><circle cx="1168" cy="318" r="5"/></g>
+</svg>
