@@ -184,7 +184,7 @@ O conceito do projeto foi inspirado por pesquisas sobre a interação entre **re
 3. **Goessl et al. (2017)** — *The effect of heart rate variability biofeedback training on stress and anxiety: a meta-analysis.* [Psychological Medicine](https://doi.org/10.1017/S0033291717001003).
 4. **Conrad et al. (2007)** — *Cardiac and respiratory patterns during panic attacks.* [Biological Psychology](https://doi.org/10.1016/j.biopsycho.2006.09.005).
 
-A equipe relata contribuições de **profissionais de Psicologia vinculadas à FMU** na discussão da proposta de psicoeducação e acolhimento. **Orientação conceitual não equivale à validação clínica formal**, que permanece uma etapa necessária para aplicações assistenciais.
+A equipe relata contribuições de **profissionais de Psicologia** na discussão da proposta de psicoeducação e acolhimento. **Orientação conceitual não equivale à validação clínica formal**, que permanece uma etapa necessária para aplicações assistenciais.
 
 **Limites importantes:**
 
