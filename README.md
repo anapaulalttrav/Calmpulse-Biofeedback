@@ -42,7 +42,7 @@
 
 O **CalmPulse** é uma iniciativa de **biofeedback acessível e psicoeducação** que explora o uso de sinais fisiológicos para apoiar a percepção corporal, a prática de respiração guiada e o registro emocional.
 
-A prova de conceito combina **Arduino Uno + sensor MAX30100**, uma interface web para visualização de **frequência cardíaca (BPM)** e **saturação periférica de oxigênio estimada (SpO₂)**, um exercício de respiração **4–7–8** e um formulário de autoavaliação.
+A prova de conceito combina **Arduino Uno R4 WiFi + sensor MAX30100**, uma interface web para visualização de **frequência cardíaca (BPM)** e **saturação periférica de oxigênio estimada (SpO₂)**, um exercício de respiração **4–7–8** e um formulário de autoavaliação.
 
 <table>
   <tr>
@@ -103,7 +103,7 @@ O conceito parte de três camadas: **aquisição fisiológica**, **processamento
 ```mermaid
 flowchart LR
   A["🧍 Pessoa<br/>sinais fisiológicos"] --> B["🔬 MAX30100<br/>sensor óptico"]
-  B --> C["⚙️ Arduino Uno<br/>aquisição de dados"]
+  B --> C["⚙️ Arduino Uno R4 WiFi<br/>aquisição de dados"]
   C --> D["💻 Interface web<br/>BPM + SpO₂"]
   D --> E["🌬️ Respiração 4–7–8"]
   E --> F["💜 Registro emocional"]
@@ -121,20 +121,29 @@ flowchart LR
 
 | Recurso | Tecnologia | Estágio |
 | :--- | :--- | :--- |
-| Aquisição de sinais | Arduino Uno + MAX30100 | ✅ Protótipo |
+| Aquisição de sinais | Arduino Uno R4 WiFi + MAX30100 | ✅ Protótipo |
 | Visualização de BPM/SpO₂ | Interface web | ✅ Demonstração, incluindo simulação |
 | Respiração guiada 4–7–8 | Animação de interface | ✅ Implementada na interface |
 | Registro de percepções emocionais | Formulário web | ✅ Protótipo |
 | Feedback físico multissensorial | LEDs, vibração e OLED | 🔜 Planejado |
 | Indicadores adicionais | GSR e estudos de VFC | 🔬 Pesquisa futura |
-| Conexão mobile | ESP32 + BLE | 🔜 Planejado |
+| Conectividade com nuvem | Wi-Fi integrado do Arduino Uno R4 WiFi + Arduino Cloud | 🔜 Integração planejada |
+| Conexão mobile | Bluetooth Low Energy (BLE) do Arduino Uno R4 WiFi | 🔜 Aplicativo planejado |
 | Reconhecimento de padrões | TinyML | 💡 Hipótese de P&D |
 
 > **Sobre a técnica 4–7–8:** a interface propõe inspirar durante 4 segundos, manter a respiração por 7 e expirar por 8. Não é uma intervenção adequada para todas as pessoas ou condições clínicas; caso haja desconforto, interrompa o exercício.
 
 ### 🔌 Hardware e cuidados técnicos
 
-A montagem atual utiliza Arduino Uno, MAX30100, protoboard, cabos e **conversão de nível lógico apropriada para o módulo**. Antes de reproduzir o circuito, consulte os requisitos elétricos do sensor e do módulo utilizado.
+A montagem atual utiliza **Arduino Uno R4 WiFi**, MAX30100, protoboard, cabos e **conversão de nível lógico apropriada para o módulo**. Antes de reproduzir o circuito, consulte os requisitos elétricos do sensor e do módulo utilizado.
+
+### ☁️ Conectividade e potencial IoT
+
+O **Arduino Uno R4 WiFi** já conta com conectividade **Wi-Fi e Bluetooth Low Energy (BLE)** integrada por meio de um módulo **ESP32-S3** embarcado. Por isso, não precisamos acrescentar obrigatoriamente uma placa ESP32 externa para explorar essas conexões. O hardware é compatível com a **Arduino Cloud**, permitindo planejar o envio de indicadores para dashboards remotos e, futuramente, um aplicativo.
+
+> **Estágio atual:** a presença de Wi-Fi e BLE na placa é uma capacidade do hardware; o envio de dados do CalmPulse para a nuvem e o aplicativo móvel permanecem **etapas de implementação e teste**, não integrações já demonstradas.
+
+📘 [Documentação oficial do Arduino Uno R4 WiFi](https://docs.arduino.cc/hardware/uno-r4-wifi/) · [Guia Arduino Cloud](https://docs.arduino.cc/tutorials/uno-r4-wifi/cloud-setup/)
 
 📖 [Consulte o guia de pinagem, comunicação I²C e troubleshooting](./docs/guiatecnico.md).
 
@@ -146,7 +155,7 @@ A montagem atual utiliza Arduino Uno, MAX30100, protoboard, cabos e **conversão
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Arduino%20Uno-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino Uno" />
+  <img src="https://img.shields.io/badge/Arduino%20Uno%20R4%20WiFi-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino Uno R4 WiFi" />
   <img src="https://img.shields.io/badge/MAX30100-Sensor%20%C3%93ptico-3B82F6?style=for-the-badge" alt="MAX30100" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" />
@@ -211,19 +220,19 @@ O CalmPulse pretende evoluir de uma prova de conceito acadêmica para um ecossis
 
 | Etapa | Evolução planejada | Resultado esperado |
 | :--- | :--- | :--- |
-| **01 — Prova de conceito** | Arduino Uno + MAX30100 + interfaces web | Demonstração funcional dos componentes atuais |
+| **01 — Prova de conceito** | Arduino Uno R4 WiFi + MAX30100 + interfaces web | Demonstração funcional dos componentes atuais |
 | **02 — Sensoriamento** | Explorar GSR e indicadores de VFC | Investigar sinais complementares, com validação |
 | **03 — Experiência física** | LEDs, vibração e display OLED | Feedback multissensorial acessível |
-| **04 — Mobilidade** | ESP32 + Bluetooth Low Energy | Integração com aplicativo para Android/iOS |
+| **04 — Conectividade e mobilidade** | Wi-Fi/BLE nativos do Arduino Uno R4 WiFi + Arduino Cloud | Envio de dados a um painel remoto e futuro aplicativo Android/iOS |
 | **05 — Inteligência embarcada** | Pesquisa com TinyML | Estudar padrões individuais, sem presumir capacidade de prever crises |
 | **06 — Acompanhamento profissional** | Painel web seguro, com consentimento | Apoio ao acompanhamento e à pesquisa, após validação |
 
 **As etapas futuras são metas de desenvolvimento, não funcionalidades atualmente disponíveis nem resultados clínicos garantidos.**
 
 <details>
-<summary><strong>💡 Por que explorar ESP32 e TinyML?</strong></summary>
+<summary><strong>💡 Por que aproveitar o Arduino Uno R4 WiFi e pesquisar TinyML?</strong></summary>
 
-O **ESP32** oferece conectividade e maior margem para soluções embarcadas. Em uma fase de pesquisa, poderemos investigar modelos leves de aprendizado de máquina para identificar **mudanças em padrões fisiológicos**, com bases de dados adequadas, avaliação de vieses, métricas de desempenho e validação externa. **Não existe atualmente comprovação de que o CalmPulse prevê crises de ansiedade.**
+O **Arduino Uno R4 WiFi** já incorpora um módulo ESP32-S3 para **Wi-Fi/BLE**, sem exigir troca da placa apenas para conectar o protótipo à nuvem. Em uma etapa futura, poderemos testar a integração com a **Arduino Cloud**, seguida de pesquisas sobre modelos leves de aprendizado de máquina (**TinyML**) para identificar mudanças em padrões fisiológicos. Isso dependerá de capacidade computacional, dados adequados, avaliação de vieses e validação externa. **Não existe atualmente comprovação de que o CalmPulse prevê crises de ansiedade.**
 
 </details>
 
@@ -279,7 +288,7 @@ O projeto é aberto à troca de ideias e ao aprendizado colaborativo. Contribui�
 Não. Ele é um protótipo experimental de monitoramento e autocuidado, sem validação para diagnóstico.
 
 **O sistema já funciona com celular por Bluetooth?**  
-Não como solução integrada da fase atual. ESP32 e BLE fazem parte do roadmap.
+Ainda não como solução integrada da fase atual. O **Arduino Uno R4 WiFi já possui Wi-Fi e Bluetooth LE**, mas a sincronização com a Arduino Cloud e o aplicativo móvel fazem parte do roadmap.
 
 **Os números da interface são sempre leituras reais?**  
 Não. Há modo de simulação. Resultados exibidos nesse modo não devem ser interpretados como medições fisiológicas.
